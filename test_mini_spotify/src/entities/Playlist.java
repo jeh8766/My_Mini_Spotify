@@ -18,7 +18,7 @@ public class Playlist {
     @Override
     public String toString() {
         final StringBuilder sb = new StringBuilder();
-        sb.append("Nome: '").append(nome).append("\n");
+        sb.append("- ").append(nome);
         return sb.toString();
     }
 }

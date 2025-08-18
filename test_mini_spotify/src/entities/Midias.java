@@ -3,8 +3,8 @@ package entities;
 import entities.enums.GenerosMusicais;
 
 public class Midias {
-    private String título;
+    private String titulo;
     private String artista;
-    private int duração;
-    private GenerosMusicais gênero;
+    private int duracao;
+    private GenerosMusicais genero;
 }

@@ -19,17 +19,19 @@ public class Usuario {
     public List<Playlist> getPlaylists() {
         return playlists;
     }
+
     public void criarPlayist(){
         String playlistName=JOptionPane.showInputDialog(null, "Digite o nome da playlist:");
         playlists.add(new Playlist(playlistName));
+        JOptionPane.showMessageDialog(null,"A Playlist "+ playlistName+" foi criada.");
     }
 
-    public void listarPlaylists(){
-        StringBuilder sb=new StringBuilder();
-        for(Playlist playlist: playlists) {
-            sb.append(playlist+"\n");
+    public String listarPlaylists() {
+        StringBuilder sb = new StringBuilder();
+        for (Playlist playlist : playlists) {
+            sb.append(playlist + "\n");
         }
-       JOptionPane.showMessageDialog(null,sb.toString());
+        return sb.toString();
     }
 
     @Override
